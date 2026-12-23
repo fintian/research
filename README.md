@@ -29,6 +29,7 @@ Fintian Research studies how AI changes the production and allocation of economi
 | `06-PROTOCOLS/` | Protocol specifications and implementation notes |
 | `07-PAPERS-AND-CASES/` | Working papers, white papers, and case studies |
 | `08-REFERENCES/` | Bibliography and source register |
+| `09-ECOSYSTEM-ARCHITECTURE/` | Fintian brand, commercialization, product lineage, and ecosystem architecture |
 
 ## Research standards
 
@@ -46,5 +47,7 @@ This repository is an evolving research archive. Documents may be marked **Draft
 ## Relationship to Fintian
 
 Fintian's mission is to make intelligence ownable and productive: individual and organizational experience, judgment, and intelligence should become their own assets. Fintian Research develops the conceptual and methodological foundations for that mission.
+
+The proposed ecosystem and commercialization architecture is documented in [`09-ECOSYSTEM-ARCHITECTURE/`](09-ECOSYSTEM-ARCHITECTURE/README.md).
 
 See [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [CHANGELOG.md](CHANGELOG.md).
